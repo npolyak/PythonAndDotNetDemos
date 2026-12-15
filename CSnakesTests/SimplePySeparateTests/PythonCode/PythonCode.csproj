@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<ProductName>Example Python Dependency</ProductName>
+		<TargetFramework>net10.0</TargetFramework>
+		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+	</PropertyGroup>
+
+	<ItemGroup>
+	  <PackageReference Include="CSnakes.Runtime" Version="2.0.0-beta.355" />
+	</ItemGroup>
+
+
+</Project>

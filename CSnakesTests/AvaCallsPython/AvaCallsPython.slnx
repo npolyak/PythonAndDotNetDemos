@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AvaCallsPython/AvaCallsPython.csproj" />
+  <Project Path="PythonCode/PythonCode.csproj" />
+</Solution>

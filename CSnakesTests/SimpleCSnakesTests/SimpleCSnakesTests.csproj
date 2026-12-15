@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net11.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Remove="my_demo.ipynb" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="CSnakes.Runtime" Version="2.0.0-beta.352" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<None Update="demo.py" SourceItemType="Python">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</None>
+		<None Update="dependent_py_code.py">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</None>
+	</ItemGroup>
+
+</Project>

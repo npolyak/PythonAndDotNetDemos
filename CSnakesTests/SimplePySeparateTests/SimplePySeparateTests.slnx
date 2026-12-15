@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PythonCode/PythonCode.csproj" />
+  <Project Path="SimplePySeparateTests/SimplePySeparateTests.csproj" />
+</Solution>

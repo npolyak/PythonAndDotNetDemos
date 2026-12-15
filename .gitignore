@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+/CSnakesTests/AvaCallsPython/.vs/AvaCallsPython.slnx
+/CSnakesTests/AvaCallsPython/AvaCallsPython/bin/Debug
+/CSnakesTests/AvaCallsPython/AvaCallsPython/obj
+/CSnakesTests/AvaCallsPython/PythonCode/obj
+/CSnakesTests/SimpleCSnakesTests/.vs
+/CSnakesTests/SimpleCSnakesTests/bin/Debug/net11.0
+/CSnakesTests/SimpleCSnakesTests/obj
+/CSnakesTests/SimplePySeparateTests/.vs
+/CSnakesTests/SimplePySeparateTests/PythonCode/bin/Debug/net10.0
+/CSnakesTests/SimplePySeparateTests/PythonCode/obj
+/CSnakesTests/SimplePySeparateTests/SimplePySeparateTests/.vs/SimplePySeparateTests.slnx
+/CSnakesTests/SimplePySeparateTests/SimplePySeparateTests/bin
+/CSnakesTests/SimplePySeparateTests/SimplePySeparateTests/obj
+/CSnakesTests/AvaCallsPython/PythonCode/bin/Debug/net11.0
+*.user

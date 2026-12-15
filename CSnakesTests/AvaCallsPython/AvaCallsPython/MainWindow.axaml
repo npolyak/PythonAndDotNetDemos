@@ -1,0 +1,61 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AvaCallsPython.MainWindow"
+        xmlns:local="using:AvaCallsPython"
+        Width="600"
+        Height="400"
+        Title="AvaCallsPython">
+    <Grid DataContext="{ReflectionBinding $parent[Window].PythonCallingViewModel}"
+          x:DataType="local:PythonCallsViewModel">
+        <StackPanel HorizontalAlignment="Center"
+                    VerticalAlignment="Center"
+                    IsVisible="{Binding IsGreetingCallerReady}">
+            <TextBlock Text="Python Engine is Loaded, you can use Python functionality"
+                       VerticalAlignment="Center"
+                       Margin="0,0,0,15"/>
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Center"
+                        VerticalAlignment="Center"
+                        Margin="0,0,0,15">
+                <TextBlock Text="Enter Name: "
+                           VerticalAlignment="Center"/>
+                <TextBox MinWidth="150"
+                         Height="25"
+                         VerticalAlignment="Center"
+                         Text="{Binding Name, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"/>
+                <Button Content="Get Greeting from Python"
+                        Margin="10,0,0,0"
+                        VerticalAlignment="Center"
+                        IsEnabled="{Binding IsNameNotEmpty}"
+                        Command="{Binding GetGreeting}"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal"
+                        HorizontalAlignment="Left"
+                        VerticalAlignment="Center">
+                <TextBlock Text="Greeting from Python: "
+                           VerticalAlignment="Center"/>
+                <TextBlock Text="{Binding ResultGreeting}"
+                           FontWeight="Bold"/>
+            </StackPanel>
+        </StackPanel>
+
+        <Grid Background="LightGray"
+              IsVisible="{Binding !IsGreetingCallerReady}">
+            <StackPanel>
+                <TextBlock Text="Loading Python Engine, please wait..."
+                           HorizontalAlignment="Center"
+                           VerticalAlignment="Center"
+                           Margin="0,0,0,10"/>
+                
+                <ProgressBar IsIndeterminate="True"
+                             Width="200"
+                             Height="20"
+                             HorizontalAlignment="Center"
+                             VerticalAlignment="Center"/>  
+            </StackPanel>
+        </Grid>
+    </Grid>
+</Window>
