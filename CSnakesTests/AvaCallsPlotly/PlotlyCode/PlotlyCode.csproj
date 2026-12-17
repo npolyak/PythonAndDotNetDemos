@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<ProductName>Example Python Dependency</ProductName>
+		<TargetFramework>net11.0</TargetFramework>
+		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<None Remove="PlotlyTest.ipynb" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="CSnakes.Runtime" Version="2.*-*" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <None Update="requirements.txt">
+	    <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+</Project>

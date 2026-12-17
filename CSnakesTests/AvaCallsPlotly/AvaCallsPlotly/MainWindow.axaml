@@ -1,0 +1,38 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="using:AvaCallsPlotly"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        Width="600"
+        Height="800"
+        x:Class="AvaCallsPlotly.MainWindow"
+        Title="AvaCallsPlotly">
+    <Grid RowDefinitions="Auto,*"
+          Margin="10"
+          x:DataType="local:PythonCallsViewModel"
+          DataContext="{ReflectionBinding $parent[Window].PythonCallingViewModel}">
+        <StackPanel Orientation="Horizontal"
+                    HorizontalAlignment="Center"
+                    Margin="10">
+            
+            <Button Content="Generate Plot"
+                    Margin="0,0,10,0"
+                    HorizontalAlignment="Center"
+                    IsEnabled="True"
+                    Command="{Binding RunPlotlyTest}"/>
+
+            <Button x:Name="GeneratePlotFromFileStringButton"
+                    Content="Generate Plot from File String"
+                    Margin="0,0,10,0"
+                    HorizontalAlignment="Center"/>
+        </StackPanel>
+        <NativeWebView x:Name="TheWebView" 
+                       Grid.Row="1"
+                       HorizontalAlignment="Stretch"
+                       VerticalAlignment="Stretch"
+                       local:WebViewSetHtmlBehavior.HtmlString="{Binding PlotHtml}">
+            
+        </NativeWebView>
+    </Grid>
+</Window>

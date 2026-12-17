@@ -236,3 +236,9 @@ __marimo__/
 /CSnakesTests/SimplePySeparateTests/SimplePySeparateTests/obj
 /CSnakesTests/AvaCallsPython/PythonCode/bin/Debug/net11.0
 *.user
+/CSnakesTests/AvaCallsPlotly/.vs
+/CSnakesTests/AvaCallsPlotly/AvaCallsPlotly/bin/Debug
+/CSnakesTests/AvaCallsPlotly/AvaCallsPlotly/obj
+/CSnakesTests/AvaCallsPlotly/PlotlyCode/bin/Debug/net11.0
+/CSnakesTests/AvaCallsPlotly/PlotlyCode/obj
+/CSnakesTests/AvaCallsPython/.vs/ProjectEvaluation

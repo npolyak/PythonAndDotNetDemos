@@ -4,7 +4,6 @@
 		<ProductName>Example Python Dependency</ProductName>
 		<TargetFramework>net11.0</TargetFramework>
 		<EmitCompilerGeneratedFiles>true</EmitCompilerGeneratedFiles>
-		
 	</PropertyGroup>
 
 	<ItemGroup>

@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AvaCallsPlotly/AvaCallsPlotly.csproj" />
+  <Project Path="PlotlyCode/PlotlyCode.csproj" />
+</Solution>
